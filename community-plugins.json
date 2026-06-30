@@ -1,5 +1,12 @@
 [
   {
+    "id": "dashboard",
+    "name": "Dashboard",
+    "author": "pikzelperfekt",
+    "description": "A custom Dashboard tab listing your instances with one-click launch. Demonstrates plugin-rendered UI.",
+    "repo": "pikzelperfekt/lodestone-dashboard"
+  },
+  {
     "id": "quick-actions",
     "name": "Quick Actions",
     "author": "pikzelperfekt",
