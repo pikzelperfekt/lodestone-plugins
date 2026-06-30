@@ -1,0 +1,16 @@
+[
+  {
+    "id": "quick-actions",
+    "name": "Quick Actions",
+    "author": "pikzelperfekt",
+    "description": "Command-palette actions: launch a random instance, and jump to the Plugins page.",
+    "repo": "pikzelperfekt/lodestone-quick-actions"
+  },
+  {
+    "id": "launch-greeter",
+    "name": "Launch Greeter",
+    "author": "pikzelperfekt",
+    "description": "Pops a friendly greeting every time you launch an instance. Demonstrates app event hooks.",
+    "repo": "pikzelperfekt/lodestone-launch-greeter"
+  }
+]
